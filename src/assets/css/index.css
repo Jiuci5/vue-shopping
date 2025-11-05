@@ -1,0 +1,683 @@
+html,body{
+    width: 52rem;
+    height: 69.5rem;
+    overflow: hidden;
+    margin: 0 auto;
+    overflow-y: auto;
+}
+/* 底部 */
+.bottom{
+    bottom: 0px;
+    height: 5.25rem;
+}
+.bottom-seat{
+    position: fixed;
+    bottom: 0;
+    left: 0px;
+    width: 100%;
+    height: 5.25rem;
+}
+.bottom-list{
+    width: 52rem;
+    height: 69.5rem;
+    margin: 0 auto;
+    border-top: 1px solid #e5e5e5;
+    background-color: #F4D1D7;
+}
+.bottom-list ul{
+    display: flex;
+    text-align: center;
+    margin: 0 auto;
+}
+.bottom-list ul li{
+    flex: 1;
+}
+.bottom-list ul li i{
+    font-size: 20px;
+}
+.bottom-list ul li span{
+    display: block;
+}
+.select{
+    color: white;
+}
+/* 头部 */
+.top-header{
+    display: flex;
+    width: 100%;
+    height: 5.25rem;
+    background-color: #F4D1D7;
+    
+}
+.top-header span{
+    display: flex;
+    line-height: 5.25rem;
+    margin: 0 auto;
+    color: white;
+    font-size: 22px;
+    justify-content: center;
+}
+.top-header .tpo-icon{
+    margin-top: 5px;
+    margin-right: 9px;
+    border-radius: 10px;
+    display: flex;
+    width: 3.75rem;
+    height: 1.6rem;
+    line-height: 1.6rem;
+    background-color:rgba(162, 158, 158,0.7);
+}
+.top-header i{
+    color: white;
+    font-size: 13px;
+    line-height: 1.6rem;
+    margin-left: 5px
+}
+.top-header p{
+    line-height: 1.6rem;
+    margin-left: 5px;
+    font-size: 15px;
+    color:white ;
+}
+/*轮播图*/
+.img{
+    padding-top: 62px;
+    margin-left: 5px;
+}
+/*导航栏*/
+.menu{
+    background-color: white;
+    border-radius: 10px;
+}
+.menu ul{
+    padding: 0px 10px 0px 10px;
+    display: flex;
+}
+.menu ul li{
+    flex: 1;
+    text-align: center;
+    margin: 0 auto;
+}
+.menu ul li span{
+    display: block;
+}
+.menu ul li svg{
+    width: 3.5rem;
+    height: 3.5rem;
+    margin-top: 10px;
+}
+/*商品展示*/
+.main{
+    overflow-y: auto;
+    background-color: #f5f5f5;
+    padding: 5px;
+}
+.main-list{
+  background-color: #fff;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    margin: 5px;
+}
+.main-list .main-img{
+    width: 30%;
+}
+.main-list img{
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.main-list .mian-item{
+    width: 70%;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    font-size: 20px;
+}
+.main-moudle-one h4{
+    white-space:nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.main-moudle-tow {
+margin-left: 240px;
+font-size: 15px;
+padding-top: 10px;
+color: #666;
+}
+.main-moudle-three {
+    font-size: 15px;
+    padding-top: 10px;
+    color: #666;
+    margin-top: -42px;
+}
+.main-moudle-fine{
+    font-size: 15px;
+}
+/*经历*/
+.top-header{
+    position: fixed;
+    width: 52rem;
+    height: 5.25rem;
+    background-color: #F4D1D7;
+}
+.film-list{
+    position: fixed;
+    width: 52rem;
+    height: 22px;
+    border-bottom: 1px solid #e5e5e5;
+    background-color: #e5e5e5;
+    margin-top: 52px;
+    
+}
+.film-list ul{
+    display: flex;
+    text-align: center;
+    margin: 0 auto;
+}
+.film-list ul li{
+    flex: 1;
+}
+.film-list ul li span{
+    display: block;
+}
+.select{
+    color: white;
+}
+.film-img{
+    display: flex;
+}
+.film-img img{
+    border-radius: 10px;
+    margin: 5px;
+}
+.film-img ul{
+    display: flex;
+    flex-direction: column;
+    margin-top: 74px;
+}
+.film-img li{
+    display: flex;
+    height:15.3rem;
+    padding: 0 5px 5px 5px;
+}
+.film-img span{
+    display: flex;
+    margin-top: 10px;
+    font-size: 25px;
+    justify-content: center;
+    align-items: center;
+}
+.film-img b{
+    display: flex;
+font-size: 15px;
+color:#666;
+}
+.film-img p{
+    height: 38px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.film-img a{
+    display: flex;
+    font-size: 20px;
+    color: rgb(113, 113, 54);
+    margin-left: 330px;
+}
+/* 购物车 */
+.cart-container {
+    width: 52rem;
+    margin: 0 auto;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .cart-title {
+    display: flex;
+    line-height: 5.25rem;
+    color:white;
+    background-color: #F4D1D7;
+    height: 5.25rem;
+    font-size: 22px;
+  }
+  .section{
+    height: 35rem;
+    overflow-y: scroll;
+
+  }
+  .cart-title p{
+    margin-left: 220px;
+  }
+  .section-title {
+    position: fixed;
+    width: 52rem;
+    height: 2rem;
+    border-bottom: 1px solid #e5e5e5;
+    background-color: #e5e5e5;
+    line-height: 2rem;
+    text-align: center;
+   }
+  .product-ul{
+    margin-top: 20px;
+  }
+  .product-list, .cart-list {
+    list-style-type: none;
+    padding: 0;
+  }
+  .product-item, .cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .product-item:hover, .cart-item:hover {
+    background-color: #f0f0f0;
+  }
+  
+  .product-name, .cart-item-name {
+    font-weight: bold;
+    text-overflow: ellipsis;
+    width: 12.5rem;
+  }
+  
+  .product-price, .cart-item-price {
+    color: #888;
+  }
+  .shopping{
+    height: 21rem;
+    overflow-y: scroll;
+  }
+  .shopping-ul{
+    margin-top: 20px;
+  }
+  .shopping-title {
+    position: fixed;
+    width: 52rem;
+    height: 2rem;
+    border-bottom: 1px solid #e5e5e5;
+    background-color: #e5e5e5;
+    line-height: 22px;
+    text-align: center;
+  } 
+  .add-to-cart-button, .remove-button {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .add-to-cart-button {
+    background-color: #F4D1D7;
+    color: white;
+  }
+  
+  .remove-button {
+    background-color: #dc3545;
+    color: white;
+  }
+  
+  .add-to-cart-button:hover {
+    background-color: #c4a8ad;
+  }
+  
+  .remove-button:hover {
+    background-color: #c82333;
+  }
+  
+  .shoping-price {
+    position: fixed;
+    flex-direction: row;
+    width: 52rem;
+    height: 3.5rem;
+    border-top: 1px solid #e5e5e5;
+    background-color: #e5e5e5;
+
+  }
+  .price{
+    width: 52rem;
+    height: 3rem;
+    display: flex;
+    justify-content: center;
+    line-height: 3rem;
+    margin-top: 5px;
+
+  }
+  .total-price {
+    display: flex;
+    margin-right: 20px;
+    font-size: 15px;
+    
+  }
+  .price-button{
+    display: flex;
+    margin-left: 20px;
+}
+ .order-img img{
+height: 8.125rem;
+}
+/* 我的 */
+.my{
+    display: flex;
+    flex-direction: column;
+    width: 52rem;
+    background-color:#edebeb;
+}
+.my-body{
+    height: 64.3rem;
+}
+.my-denglu{
+    width: 11.5rem;
+    height: 11.5rem;
+    flex-direction: column;
+    background-color: white;
+    margin:  0 auto;
+    margin-top: 72px;
+    border-radius: 100%;
+}
+.my-denglu i{
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.my-denglu span{
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.all{
+    height: 2.5rem;
+    font-size: 20px;
+    margin: 0px 7px;
+    border-bottom: 1px solid #e5e5e5;
+}
+.all p{
+    font-size: 15px;
+    line-height: 2.5rem;
+    padding: 0 10px;
+}
+.my-all{
+    height: 10.5rem;
+    width: 45rem;
+    background-color: white;
+    margin:  0 auto;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+.my-list{
+    height: 20rem;
+    width: 45rem;
+    background-color: white;
+    margin:  0 auto;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+.all ul{
+    display: flex;
+}
+.all-li{
+    width: 5rem;
+    float: left;
+    margin: 20px;
+}
+.all-li i{
+    font-size: 20px;
+    justify-content: center;
+    display: flex;
+}
+.all-li span{
+    display: flex;
+    justify-content: center;
+}
+.my-list li{
+    line-height: 4rem;
+    margin-left: 15px;
+    height: 4rem;
+    border-bottom: 1px solid #e5e5e5;
+}
+.my-exit{
+    width: 45rem;
+    height: 5rem;
+    background-color: white;
+    margin:  0 auto;
+    margin-top: 20px;
+    border-radius: 10px;
+    line-height: 5rem;
+    text-align: center;
+}
+/* 角色介绍 */
+.meber-head{
+    display: flex;
+    width: 52rem;
+    flex-direction: column;
+    height: 70rem;
+    align-items: center;
+}
+.head-body{
+    display: flex;
+    border: 1px solid #666;
+    justify-content: center;
+    width: 43rem;
+    height: 45rem;
+}
+.head-body p{
+    display: flex;
+}
+.head-p{
+    display: flex;
+    width: 100%;
+    height: 30rem;
+    background-color: #e5e5e5;
+    line-height: 40px;
+    justify-content: center;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.box{
+    margin: 10px 10px;
+    width: 43rem;
+    height: 30rem;
+
+}
+.head-list li{
+    height: 3rem;
+    border: 1px solid black;
+    text-align: center;
+    line-height: 3rem;
+}
+.head-top{
+    margin-top: 60px;
+    display: flex;
+    height:4rem;
+    width: 43.2rem;
+    background-color: #888;
+    line-height: 4rem;
+    justify-content: center;
+    font-size: 20px;
+}
+.head-xc{
+    flex-direction: column;
+    display: flex;
+    width: 43rem;
+    height: 45rem;
+}
+.head-xc p{
+    display: flex;
+    height:4rem;
+    width: 43.2rem;
+    margin-top: 10px;
+    background-color: #888;
+    line-height: 4rem;
+    justify-content: center;
+    font-size: 20px;
+}
+/* 卡面 */
+.card-list {
+    display: flex;
+    width: 52rem;
+    height: 64rem;
+    overflow-x: scroll;
+}
+.card-list ul{
+    display: flex;
+    margin-top: 62px;
+
+}
+.card-list li{
+    width: 20rem;
+    float: left;
+    margin: 10px ;
+}
+.card-list li p{
+    height: 2rem;
+    width: 20rem;
+    background-color: #888;
+    margin-bottom: 10px;
+    text-align: center;
+}
+.goos-body{
+    display: flex;
+    width: 52rem;
+    height: 64rem;
+    background-color: #888;
+      justify-content: center;
+    align-items: center;
+}
+.goos{
+    width: 40rem;
+    height: 55rem;
+    margin-top: 60px;
+    flex-direction: column;
+    display: flex;
+    background-color: white;
+    padding: 10px;
+}
+.goos .goos-p{
+    height: 4rem;
+    width: 40rem;
+    text-align: center;
+    line-height: 4rem;
+    border-bottom: 1px solid black;
+    font-size: 20px;
+}
+
+.goos-list img{
+    margin: 15px;
+}
+.goos-top {
+    display: flex;
+    font-size: 20px;
+    border-bottom: 1px solid black;
+
+}
+.li-box{
+    display: flex;
+    flex-direction: column;
+}
+.goos-top span{
+    display: flex;
+    height: 3rem;
+}
+.goos-list li b{
+    display: flex;
+    font-size: 10px;
+    height: 20px;
+    margin-top: 10px;
+}
+.li-box a{
+    color: red;
+    margin-top: 40px;
+}
+.goos-cente p{
+    height: 4rem;
+    width: 40rem;
+    text-align: center;
+    line-height: 4rem;
+    font-size: 20px;
+}
+.goos-cente li{
+    height: 4rem;
+    font-size: 15px;
+
+}
+.goos-btu{
+    line-height: 10rem;
+    text-align: center;
+
+}
+.goos-btu button{
+    border-radius: 10px;
+    height: 3rem;
+    width: 35rem;
+}
+
+/* 全部订单 */
+.all-top{
+    display: flex;
+    flex-direction: row;
+}
+.all-top ul{
+    margin-top:52px ;
+    display: flex;
+    height: 3rem;
+    width: 52rem;
+    background-color: #e5e5e5;
+}
+.all-top ul li{
+    margin: auto;
+}
+
+.all-order{
+    display: flex;
+    flex-direction: column;
+    
+}
+.all-box{
+    display: flex;
+    margin-top: 82px;
+    flex-direction: column;
+}
+.all-list{
+    display: flex;
+    background-color: #e5e5e5;
+    width: 44rem;
+    height: 13rem;
+    margin: 0 auto;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+.all-img img{
+    margin: 10px;
+}
+.all-img{
+    display: flex;
+}
+.img-box{
+    margin: 20px;
+}
+.img-box span{
+    display: flex;
+    height: 3rem;
+    font-size: 20px;
+}
+.img-box b{
+    display: flex;
+    font-size: 10px;
+    height: 2rem;
+    margin-top: 10px;
+}
+.img-box a{
+    color: red;
+    margin-top: 50px;
+    font-size: 15px;
+}
+.img-box button{
+margin-left: 180px;
+}
